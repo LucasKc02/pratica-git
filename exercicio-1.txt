@@ -1,3 +1,5 @@
-git init
-git diff
-git add
+git init-Inicia o git dentro do repositório adicionando a pasta oculta “.git”
+git diff-Mostra as diferenças do conteúdo do arquivo atual em comparação com o último
+commit
+git add-Adiciona o arquivo para “staging area”, local onde os arquivos
+ficam para serem versionados (commits)
